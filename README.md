@@ -53,18 +53,6 @@ php artisan migrate:fresh --seed
 
 ---
 
-## 🔑 Akun Demo (1-Klik Login Tersedia di Halaman Masuk)
-
-Pada halaman login (`/login`), telah disediakan tombol **1-Klik Masuk Cepat** untuk kemudahan pengujian:
-
-| Peran (Role) | Nama | Email / ID Pura | Kata Sandi |
-| :--- | :--- | :--- | :--- |
-| **Umat (Devotee)** | Wisnu | `wisnu@mandiras.id` / `PMTS-0412` | `mandiras123` |
-| **Pengurus (Admin)** | Admin Pura | `admin.pura@mandiras.id` / `PMTS-ADMIN` | `mandiras123` |
-
-*Catatan: Pendaftaran umat baru (`/register`) juga langsung menerbitkan ID Pura otomatis (`PMTS-04xx`).*
-
----
 
 ## 🚀 Panduan Menjalankan Aplikasi
 
